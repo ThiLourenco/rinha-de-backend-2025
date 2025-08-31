@@ -15,3 +15,6 @@ Minha parcial da primeira participação;
 
 Resultado Final;
 <img src="./asserts/node-final.png">
+
+Resultado Final Atualizado;
+<img src="./asserts/node-final-2.png">
