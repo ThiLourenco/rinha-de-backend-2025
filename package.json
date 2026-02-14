@@ -15,7 +15,7 @@
     "axios": "^1.7.2",
     "bullmq": "^5.56.9",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2",
+    "express": "^4.22.1",
     "redis": "^4.7.1"
   },
   "devDependencies": {
